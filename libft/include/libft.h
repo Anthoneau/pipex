@@ -18,6 +18,7 @@
 # include <string.h>
 # include <limits.h>
 # include <stdarg.h>
+# include <stdio.h>
 # ifndef BUFFER_SIZE
 #  define BUFFER_SIZE 2147483647
 # endif
